@@ -1,0 +1,22 @@
+name: GhostSpear
+version: '${project.version}'
+main: com.southpoint.ghostspear.GhostSpearPlugin
+api-version: '26.3'
+author: Controversy
+description: Freeze into an invisible ghost state leaving a decoy vessel behind, then lunge-teleport onto a target for a lethal strike.
+
+commands:
+  makespear:
+    description: Turns the item in your hand into a Ghost Spear.
+    usage: /makespear
+  cancelghost:
+    description: Force-cancels your own active ghost state, restoring you and removing your vessel.
+    usage: /cancelghost
+
+permissions:
+  ghostspear.craft:
+    description: Allows using /makespear to create a Ghost Spear
+    default: op
+  ghostspear.use:
+    description: Allows using a Ghost Spear's ghost/lunge ability once you have one
+    default: true
